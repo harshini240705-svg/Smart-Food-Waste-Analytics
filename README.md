@@ -1,36 +1,24 @@
-🌱 Smart Food Waste Analytics Dashboard
-📌 Project Overview
+# 🌱 Smart Food Waste Analytics Dashboard
 
-This project analyzes food waste patterns using Microsoft Excel and Power BI. The objective is to identify factors contributing to food waste and provide actionable insights for reducing wastage.
+## Tools Used
+- Microsoft Excel
+- Power BI
+- DAX
+- Power Query
 
-🛠 Tools Used
-Microsoft Excel
-Power BI
-DAX
-Power Query
-📊 Dashboard Features
-Executive Dashboard
-Operational Waste Analysis
-Business Insights & Recommendations
-Interactive Slicers
-KPI Cards
-Treemap
-Scatter Plot
-Matrix Report
-📈 KPIs
-Total Food
-Total Waste
-Waste Percentage
-Food Consumed
-Total Events
-📁 Dataset
+## Dataset
+- Source: Kaggle
 
-Source: Kaggle
+## Dashboard Pages
+- Executive Dashboard
+- Operational Waste Analysis
+- Business Insights & Recommendations
 
-💡 Key Insights
-Large events generate higher food waste.
-Storage conditions impact wastage.
-Seasonal variations influence food waste.
-Better planning reduces waste.
-
+## Key Features
+- KPI Cards
+- Interactive Slicers
+- Treemap
+- Scatter Chart
+- Matrix Report
+- Business Recommendations
 
